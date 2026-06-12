@@ -1,0 +1,12 @@
+# 训练 / 数据生成
+torch==2.8.0
+transformers>=4.49
+datasets>=2.18
+numpy
+tensorboard
+openai>=1.40          # 调用 SaaS LLM 生成语料(OpenAI 兼容接口)
+httpx
+
+# 推理(生产路径): vLLM 跑主干提 hidden state
+# 注意 vLLM 需匹配 CUDA / torch 版本，按官方说明安装
+vllm>=0.6.3
